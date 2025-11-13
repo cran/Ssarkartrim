@@ -1,0 +1,8 @@
+3e3c95b266de244319c8d13ccef29b4a *DESCRIPTION
+ddeb0df9f21ef84bc51afdcdc48634eb *NAMESPACE
+321a6d542a7161ccc38d923bb69dc7e2 *R/kTrimMean.R
+465adb61294973478e7a884183b89471 *build/vignette.rds
+8cb327fd48e55b9e120ede2afd5f476c *inst/doc/intro-to-Ssarkartrim.Rmd
+a502e514e9ef42d21ddf9fefa57ddd38 *inst/doc/intro-to-Ssarkartrim.html
+bc405b0440f45ee7ca30396bbc49ed5f *man/kTrimMean.Rd
+8cb327fd48e55b9e120ede2afd5f476c *vignettes/intro-to-Ssarkartrim.Rmd
